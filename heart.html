@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    background:pink;
+    text-align:center;
+    font-family:Arial;
+}
+
+/* Main heading */
+h1{
+    color:white;
+    margin-top:40px;
+}
+
+/* Center name style */
+.name{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:60px;
+    font-style:italic;
+    font-weight:bold;
+    color:white;
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px darkred;
+}
+
+/* Heart style */
+.heart{
+    position:absolute;
+    color:red;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+/* Floating animation */
+@keyframes float{
+    0%{
+        transform: translateY(100vh);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-10vh);
+        opacity:0;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1> Happy Birthday </h1>
+<h4>Hi Mr. Hariharan,
+
+I want to say something to you. You have given me wonderful memories that I will always cherish. Every time I sit alone, I think about how our journey started and how it is still going on.
+
+I feel lucky to have a wonderful soulmate like you. No matter how long we are apart or how many days we don’t speak, you will always be my first priority.
+
+I promise you one thing — I will always be there for you. Maybe I’m not always beside you, but in my heart there will always be a special place for you.
+
+Thank you for coming into my life and helping me become a better and stronger version of myself. 💫</h4>
+
+<!-- Center Name -->
+<div class="name">Hariharan</div>
+
+<script>
+for(let i=0;i<120;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"%";
+    heart.style.animationDuration=(3+Math.random()*5)+"s";
+    heart.style.fontSize=(10+Math.random()*30)+"px";
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
